@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables
+.env
+.env.local
+.env.production
+*.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Model files (large)
+model/
+*.pth
+*.pt
+*.onnx
+
+# Results and uploads
+results/
+uploads/
+backend/results/
+backend/uploads/
+
+# Cache
+.cache/
+transformers_cache/
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.bak
