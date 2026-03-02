@@ -4,3 +4,6 @@
 [submodule "AgriPulse-CattleDetectionAPI-HFSpace"]
 	path = AgriPulse-CattleDetectionAPI-HFSpace
 	url = https://github.com/ahammadshawki8/AgriPulse-CattleDetectionAPI-HFSpace
+[submodule "AgriPulse-frontend"]
+	path = AgriPulse-frontend
+	url = https://github.com/Mumtio/AgriPulse-frontend
